@@ -1,0 +1,32 @@
+.header {
+    position: relative;
+    z-index: 2;
+    padding-top: 28px;
+    &__top {
+        display: flex;
+        align-items: center;
+        height: 40px;
+    }
+    &__brand { 
+        display: block; 
+        flex: none; 
+    }
+    &__logo { 
+        width: 262px; 
+        height: 26px; 
+    }
+    &__slogan {
+        margin-left: 28px;
+        color: @color-text;
+        font-family: @font-nav;
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 18px;
+        white-space: nowrap;
+    }
+    &__actions { 
+        display: flex; 
+        gap: 19px; 
+        margin-left: auto; 
+    }
+}

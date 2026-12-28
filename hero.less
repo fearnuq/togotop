@@ -1,0 +1,95 @@
+.hero {
+    position: relative;
+    height: 627px;
+    .container { height: 100%; }
+
+    &__title {
+        position: absolute;
+        left: 0;
+        top: 72px;
+        width: 799px;
+        font-family: @font-main;
+        font-size: 50px;
+        font-weight: 700;
+        line-height: 1.39;
+        letter-spacing: .03em;
+    }
+    &__accent { 
+        color: @color-purple; 
+        &--green { 
+            color: @color-green; 
+        } 
+    }
+    &__text {
+        position: absolute;
+        left: 4px;
+        top: 261px;
+        width: 501px;
+        font-size: 24px;
+        font-weight: 700;
+        line-height: 1.67;
+    }
+    &__cta { 
+        position: absolute; 
+        left: 0; 
+        top: 454px; 
+    }
+
+    &__bars { 
+        position: absolute; 
+        left: 483px; 
+        top: 225px; 
+        width: 459px;
+        height: 312px; 
+    }
+    &__line { 
+        position: absolute; 
+        left: 400px; 
+        top: 110px; 
+        width: 510px; 
+        height: 396px; 
+    }
+}
+.bar {
+    position: absolute;
+    border-radius: 20px;
+    background: linear-gradient(to bottom, @color-purple, rgba(127, 90, 240, 0));
+    &--1 { 
+        left: 119px; 
+        top: 167px; 
+        width: 101px; 
+        height: 145px; 
+        opacity: 40%; 
+    }
+    &--2 { 
+        left: 0; 
+        top: 250px; 
+        width: 101px; 
+        height: 62px; 
+        opacity: 10%; 
+    }
+    &--3 { 
+        left: 238px; 
+        top: 108px; 
+        width: 102px; 
+        height: 204px; 
+        opacity: 60%; 
+    }
+    &--4 { 
+        left: 358px; 
+        top: 0; 
+        width: 101px; 
+        height: 312px; 
+    }
+}
+
+.hero__visual {
+    position: absolute;
+    left: 851px;
+    top: 11px;
+    width: 527px;
+    height: 593px;
+    max-width: none;
+}
+
+
