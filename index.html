@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOGOTOP – система продвижения товаров на Wildberries</title>
+  <meta name="description" content="TOGOTOP – полный набор инструментов для продвижения товаров на Wildberries.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Varela&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dist\style.css">
+</head>
+<body>
+  <div class="page">
+  <header class="header">
+    <div class="container">
+      <div class="header__top">
+        <a class="header__brand" href="#hero"><img class="header__logo" src="img/icons/logo.png" width="262" height="26" alt="TOGOTOP"></a>
+        <p class="header__slogan">Продвижение товаров на Wildberries</p>
+        <div class="header__actions">
+          <a class="button button--outline-purple" href="#">Войти</a>
+          <a class="button button--outline-green" href="#">Зарегистрироваться</a>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#how-it-works">Как это работает</a></li>
+          <li class="nav__item"><a class="nav__link nav__link--dropdown" href="#services">Сервисы</a></li>
+          <li class="nav__item"><a class="nav__link" href="#tariffs">Тарифы</a></li>
+          <li class="nav__item"><a class="nav__link nav__link--accent" href="#migration">Переезд на TOGOTOP</a></li>
+          <li class="nav__item"><a class="nav__link nav__link--dropdown" href="#partners">Партнерам</a></li>
+          <li class="nav__item"><a class="nav__link" href="#help">Помощь</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container">
+        <h1 class="hero__title">С TOGOTOP <span class="hero__accent">ваши товары</span><br>всегда будут <span class="hero__accent hero__accent--green">в ТОПе</span></h1>
+        <p class="hero__text">Полный набор инструментов для продвижения на Wildberries, которые выведут ваш бизнес на новый уровень.</p>
+        <a class="button button--primary hero__cta" href="error.html">Попробовать бесплатно</a>
+
+        <div class="hero__bars" aria-hidden="true"><i class="bar bar--1"></i><i class="bar bar--2"></i><i class="bar bar--3"></i><i class="bar bar--4"></i></div>
+        <img class="hero__line" src="img\icons\line.png" width="510" height="396" alt="">
+       <img class="hero__visual" src="img\icons\Group 2279.png" width="527" height="593" alt="Спортивные кроссовки, рейтинг 4.9, 1756 отзывов">
+      </div>
+    </section>
+
+    <section class="stats" aria-labelledby="stats-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="stats-title">Показатели сервиса</h2>
+        <ul class="stats__list">
+          <li class="stats__item"><div class="counter"><span class="counter__digit">3</span><span class="counter__digit">1</span><span class="counter__digit">9</span><span class="counter__digit"><span class="counter__roll"><span>5</span><span>6</span><span>5</span></span></span></div><p class="stats__label">Зарегистрировались на сервисе</p></li>
+          <li class="stats__item"><div class="counter"><span class="counter__digit">3</span><span class="counter__digit">1</span><span class="counter__digit">9</span><span class="counter__digit">7</span><span class="counter__digit">5</span><span class="counter__digit"><span class="counter__roll"><span>8</span><span>9</span><span>8</span></span></span></div><p class="stats__label">Сделанных вуыкупов</p></li>
+          <li class="stats__item"><div class="counter"><span class="counter__digit">3</span><span class="counter__digit">1</span><span class="counter__digit">9</span><span class="counter__digit">7</span><span class="counter__digit"><span class="counter__roll"><span>8</span><span>9</span><span>8</span></span></span></div><p class="stats__label">Действий с товарами</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <h2 class="section-title">Возможности <span class="section-title__accent">сервиса</span></h2>
+                <div class="svc">
+          <input class="svc__radio visually-hidden" type="radio" name="svc" id="svc-1" aria-label="Самовыкупы" checked>
+          <input class="svc__radio visually-hidden" type="radio" name="svc" id="svc-2" aria-label="Стоимость">
+          <input class="svc__radio visually-hidden" type="radio" name="svc" id="svc-3" aria-label="Управление">
+          <input class="svc__radio visually-hidden" type="radio" name="svc" id="svc-4" aria-label="Статистика">
+
+          <div class="svc__stage">
+            <img class="svc__chart" src="img\icons\services.png" alt="">
+
+            <label class="svc__dot svc__dot--1" for="svc-1">
+              <img src="img\icons\computer.png" width="30" height="30" alt="">
+            </label>
+            <label class="svc__dot svc__dot--2" for="svc-2">
+             <img src="img\icons\calculator-cta.png" width="30" height="30" alt="">
+            </label>
+            <label class="svc__dot svc__dot--3" for="svc-3">
+              <img src="img\icons\phone.png" width="30" height="30" alt="">
+            </label>
+            <label class="svc__dot svc__dot--4" for="svc-4">
+              <img src="img\icons\grade.png" width="30" height="30" alt="">
+            </label>
+          </div>
+
+          <div class="svc__panels">
+            <div class="svc__panel">
+              <h3 class="svc__title">Автоматизированная<br>система самовыкупов</h3>
+              <p class="svc__text">Поставщики, производители, владельцы<br>интернет-магазинов, которые планируют<br>расширить каналы сбыта через маркетплейсы.</p>
+            </div>
+            <div class="svc__panel">
+              <h3 class="svc__title">Понятная стоимость</h3>
+              <p class="svc__text">Вы видите цену каждого действия до запуска. Пополняйте баланс на нужную сумму и не переплачивайте.</p>
+            </div>
+            <div class="svc__panel">
+              <h3 class="svc__title">Управление из личного кабинета</h3>
+              <p class="svc__text">Запускайте и останавливайте продвижение, меняйте настройки для каждого товара в пару кликов.</p>
+            </div>
+            <div class="svc__panel">
+              <h3 class="svc__title">Статистика по каждому товару</h3>
+              <p class="svc__text">Отслеживайте позиции, выкупы и динамику продаж, чтобы видеть, какие действия работают.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="problems">
+      <div class="container">
+        <h2 class="section-title section-title--tall">Проблемы, которые <span class="section-title__accent">решает TOGOTOP</span></h2>
+        <div class="tabs">
+          <input class="tabs__radio visually-hidden" type="radio" name="problems" id="tab-scale" checked>
+          <input class="tabs__radio visually-hidden" type="radio" name="problems" id="tab-auto">
+          <input class="tabs__radio visually-hidden" type="radio" name="problems" id="tab-reputation">
+          <input class="tabs__radio visually-hidden" type="radio" name="problems" id="tab-analytics">
+          <div class="tabs__nav">
+            <label class="tabs__label" for="tab-scale">Масштабирование</label>
+            <label class="tabs__label" for="tab-auto">Автоматизация</label>
+            <label class="tabs__label" for="tab-reputation">Репутация</label>
+            <label class="tabs__label" for="tab-analytics">Аналитика</label>
+          </div>
+          <div class="tabs__panels">
+            <div class="tabs__panel">
+              <img class="tabs__img" src="img/icons/problems.png" width="551" height="358" alt="">
+              <div class="tabs__text">
+                <h3 class="tabs__title">Увеличение объема продаж</h3>
+                <p class="tabs__line"><span class="tabs__mark tabs__mark--problem">Проблема</span><span class="tabs__colon">:</span> нет понимания, как масштабировать свой бизнес на Wildberries.</p>
+                <p class="tabs__line"><span class="tabs__mark tabs__mark--solution">Решение</span><span class="tabs__colon">:</span> в TOGOTOP есть все инструменты для продвижения товарных карточек <br>в ТОП категорий маркетплейса.</br></p>
+              </div>
+            </div>
+            <div class="tabs__panel">
+              <img class="tabs__img" src="img/icons/problems-automation.png" width="551" height="358" alt="">
+              <div class="tabs__text">
+                <h3 class="tabs__title">Экономия времени на рутине</h3>
+                <p class="tabs__line"><span class="tabs__mark tabs__mark--problem">Проблема</span><span class="tabs__colon">:</span> нет времени вручную проверять позиции и запускать продвижение для каждого товара.</p>
+                <p class="tabs__line"><span class="tabs__mark tabs__mark--solution">Решение</span><span class="tabs__colon">:</span> TOGOTOP делает повторяющиеся действия за вас, а вы занимаетесь развитием бизнеса.</p>
+              </div>
+            </div>
+            <div class="tabs__panel">
+              <img class="tabs__img" src="img/icons/problems-reputation.png" width="551" height="358" alt="">
+              <div class="tabs__text">
+                <h3 class="tabs__title">Рост рейтинга и доверия</h3>
+                <p class="tabs__line"><span class="tabs__mark tabs__mark--problem">Проблема</span><span class="tabs__colon">:</span> у новых товаров мало отзывов и оценок, поэтому покупатели выбирают конкурентов.</p>
+                <p class="tabs__line"><span class="tabs__mark tabs__mark--solution">Решение</span><span class="tabs__colon">:</span> инструменты TOGOTOP помогают работать с отзывами и рейтингом и быстрее завоевать доверие покупателей.</p>
+              </div>
+            </div>
+            <div class="tabs__panel">
+              <img class="tabs__img" src="img/icons/problems-analytics.png" width="551" height="358" alt="">
+              <div class="tabs__text">
+                <h3 class="tabs__title">Понятная статистика по товарам</h3>
+                <p class="tabs__line"><span class="tabs__mark tabs__mark--problem">Проблема</span><span class="tabs__colon">:</span> непонятно, какие действия приносят продажи, а на что просто уходят деньги.</p>
+                <p class="tabs__line"><span class="tabs__mark tabs__mark--solution">Решение</span><span class="tabs__colon">:</span> в личном кабинете TOGOTOP видна статистика по каждому товару, и сразу ясно, что работает.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps" id="how-it-works">
+      <div class="container">
+        <h2 class="section-title">С <span class="section-title__accent">TOGOTOP</span> все просто</h2>
+        <div class="steps__grid">
+          <ol class="steps__list">
+            <li class="steps__item">
+              <span class="steps__num steps__num--green">1</span>
+              <h3 class="steps__title">Зарегистрируйтесь</h3>
+              <p class="steps__text">На вашем балансе уже есть <b>150 рублей</b>, которые<br>вы можете потратить на тест платформы</p>
+            </li>
+            <li class="steps__item">
+              <span class="steps__num">2</span>
+              <h3 class="steps__title">Пополните баланс личного кабинета</h3>
+              <p class="steps__text">Выберите один из тарифов пополнения<br>или внесите произвольную сумму пополнения</p>
+            </li>
+            <li class="steps__item">
+              <span class="steps__num">3</span>
+              <h3 class="steps__title">Запустите продвижение</h3>
+              <p class="steps__text">Используйте все инструменты платформы<br>для продвижения ваших товаров на маркетплейсе</p>
+            </li>
+          </ol>
+          <div class="steps__card"><img class="steps__img" src="img\icons\dashboard.png" width="564" height="352" alt="Личный кабинет TOGOTOP"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="partners" id="partners">
+      <div class="container">
+        <h2 class="section-title">Наши <span class="section-title__accent">партнеры</span></h2>
+        <ul class="partners__list">
+          <li><img class="partners__logo" src="img/icons/anabar.png" width="192" height="53" alt="Anabar"></li>
+          <li><img class="partners__logo" src="img/icons/insales.png" width="148" height="45" alt="inSales"></li>
+          <li><img class="partners__logo" src="img/icons/mysclad.png" width="206" height="32" alt="МойСклад"></li>
+          <li><img class="partners__logo" src="img/icons/sellerexpert.png" width="177" height="81" alt="Seller Expert"></li>
+          <li><img class="partners__logo" src="img/icons/a9agency.png" width="187" height="59" alt="A9 agency"></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="audience">
+      <div class="container">
+        <h2 class="section-title">Для кого подойдет <span class="section-title__accent">TOGOTOP</span></h2>
+        <ul class="audience__list">
+          <li class="audience__card audience__card--wide">
+            <img class="audience__bg" src="C:\Users\user\Desktop\togotop\img\icons\audience-bg.png" width="208" height="208" alt="">
+            <img class="audience__icon audience__icon--small" src="img/icons/newbie.png" width="71" height="71" alt="">
+            <h3 class="audience__title">Новичок</h3>
+            <p class="audience__text">Поставщики, производители, владельцы<br>интернет-магазинов, которые планируют<br>расширить каналы сбыта через маркетплейсы.</p>
+          </li>
+          <li class="audience__card"><img class="audience__icon" src="img/icons/seller.png" width="111" height="111" alt=""><h3 class="audience__title">Действующий<br>селлер</h3></li>
+          <li class="audience__card"><img class="audience__icon" src="img/icons/manager.png" width="111" height="111" alt=""><h3 class="audience__title">Менеджер<br>маркетплейса</h3></li>
+          <li class="audience__card"><img class="audience__icon" src="img/icons/agency.png" width="111" height="111" alt=""><h3 class="audience__title">Digital студии<br>и агентства</h3></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="container">
+        <div class="reviews__content">
+          <p class="reviews__tag">#отзывыклиентов</p>
+          <h2 class="reviews__title">Пользователи<br>платформы <span class="reviews__accent">говорят<br>о TOGOTOP</span></h2>
+          <p class="reviews__text">97% клиентов довольны круглосуточной<br>техподдержкой</p>
+          <a class="button button--primary" href="#">Зарегистрироваться</a>
+        </div>
+        <div class="reviews__list">
+          <div class="reviews__col reviews__col--1">
+            <article class="review review--shifted">
+              <img class="review__avatar" src="togotop\img\icons\Ellipse 107.png" width="68" height="68" alt="">
+              <p class="review__name">Егор С.</p>
+              <p class="review__brand">Бренд <b>Musthave</b></p>
+              <img class="review__stars" src="img\icons\stars.png" width="113" height="15" alt="Оценка 5 из 5">
+              <time class="review__date" datetime="2022-04-02">02.04.2022</time>
+              <p class="review__text">Система огонь! Уже шестой проект Система огонь! Уже шестой проект на ней делаю. Уже шестой проект Система огонь!</p>
+              <img class="review__like" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__like-text">Нравится</span>
+              <img class="review__dislike" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__dislike-count">0</span>
+            </article>
+            <article class="review">
+              <img class="review__avatar" src="img\icons\Ellipse 107.png" width="68" height="68" alt="">
+              <p class="review__name">Егор С.</p>
+              <p class="review__brand">Бренд <b>Musthave</b></p>
+              <img class="review__stars" src="img\icons\stars.png" width="113" height="15" alt="Оценка 5 из 5">
+              <time class="review__date" datetime="2022-04-02">02.04.2022</time>
+              <p class="review__text">Система огонь! Уже шестой проект Система огонь! Уже шестой проект на ней делаю. Уже шестой проект Система огонь!</p>
+              <img class="review__like" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__like-text">Нравится</span>
+              <img class="review__dislike" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__dislike-count">0</span>
+            </article>
+            <article class="review">
+              <img class="review__avatar" src="img\icons\Ellipse 107.png" width="68" height="68" alt="">
+              <p class="review__name">Егор С.</p>
+              <p class="review__brand">Бренд <b>Musthave</b></p>
+              <img class="review__stars" src="img\icons\stars.png" width="113" height="15" alt="Оценка 5 из 5">
+              <time class="review__date" datetime="2022-04-02">02.04.2022</time>
+              <p class="review__text">Система огонь! Уже шестой проект Система огонь! Уже шестой проект на ней делаю. Уже шестой проект Система огонь!</p>
+              <img class="review__like" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__like-text">Нравится</span>
+              <img class="review__dislike" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__dislike-count">0</span>
+            </article>
+          </div>
+          <div class="reviews__col reviews__col--2">
+            <article class="review review--shifted">
+              <img class="review__avatar" src="img\icons\Ellipse 107.png" width="68" height="68" alt="">
+              <p class="review__name">Егор С.</p>
+              <p class="review__brand">Бренд <b>Musthave</b></p>
+              <img class="review__stars" src="img\icons\stars.png" width="113" height="15" alt="Оценка 5 из 5">
+              <time class="review__date" datetime="2022-04-02">02.04.2022</time>
+              <p class="review__text">Система огонь! Уже шестой проект Система огонь! Уже шестой проект на ней делаю. Уже шестой проект Система огонь!</p>
+              <img class="review__like" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__like-text">Нравится</span>
+              <img class="review__dislike" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__dislike-count">0</span>
+            </article>
+            <article class="review">
+              <img class="review__avatar" src="img\icons\Ellipse 107.png" width="68" height="68" alt="">
+              <p class="review__name">Егор С.</p>
+              <p class="review__brand">Бренд <b>Musthave</b></p>
+              <img class="review__stars" src="img\icons\stars.png" width="113" height="15" alt="Оценка 5 из 5">
+              <time class="review__date" datetime="2022-04-02">02.04.2022</time>
+              <p class="review__text">Система огонь! Уже шестой проект Система огонь! Уже шестой проект на ней делаю. Уже шестой проект Система огонь!</p>
+              <img class="review__like" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__like-text">Нравится</span>
+              <img class="review__dislike" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__dislike-count">0</span>
+            </article>
+            <article class="review">
+              <img class="review__avatar" src="img\icons\Ellipse 107.png" width="68" height="68" alt="">
+              <p class="review__name">Егор С.</p>
+              <p class="review__brand">Бренд <b>Musthave</b></p>
+              <img class="review__stars" src="img\icons\stars.png" width="113" height="15" alt="Оценка 5 из 5">
+              <time class="review__date" datetime="2022-04-02">02.04.2022</time>
+              <p class="review__text">Система огонь! Уже шестой проект Система огонь! Уже шестой проект на ней делаю. Уже шестой проект Система огонь!</p>
+              <img class="review__like" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__like-text">Нравится</span>
+              <img class="review__dislike" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__dislike-count">0</span>
+            </article>
+          </div>
+          <div class="reviews__col reviews__col--3">
+            <article class="review review--shifted">
+              <img class="review__avatar" src="img\icons\Ellipse 107.png" width="68" height="68" alt="">
+              <p class="review__name">Егор С.</p>
+              <p class="review__brand">Бренд <b>Musthave</b></p>
+              <img class="review__stars" src="img\icons\stars.png" width="113" height="15" alt="Оценка 5 из 5">
+              <time class="review__date" datetime="2022-04-02">02.04.2022</time>
+              <p class="review__text">Система огонь! Уже шестой проект Система огонь! Уже шестой проект на ней делаю. Уже шестой проект Система огонь!</p>
+              <img class="review__like" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__like-text">Нравится</span>
+              <img class="review__dislike" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__dislike-count">0</span>
+            </article>
+            <article class="review">
+              <img class="review__avatar" src="img\icons\Ellipse 107.png" width="68" height="68" alt="">
+              <p class="review__name">Егор С.</p>
+              <p class="review__brand">Бренд <b>Musthave</b></p>
+              <img class="review__stars" src="img\icons\stars.png" width="113" height="15" alt="Оценка 5 из 5">
+              <time class="review__date" datetime="2022-04-02">02.04.2022</time>
+              <p class="review__text">Система огонь! Уже шестой проект Система огонь! Уже шестой проект на ней делаю. Уже шестой проект Система огонь!</p>
+              <img class="review__like" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__like-text">Нравится</span>
+              <img class="review__dislike" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__dislike-count">0</span>
+            </article>
+            <article class="review">
+              <img class="review__avatar" src="img\icons\Ellipse 107.png" width="68" height="68" alt="">
+              <p class="review__name">Егор С.</p>
+              <p class="review__brand">Бренд <b>Musthave</b></p>
+              <img class="review__stars" src="img\icons\stars.png" width="113" height="15" alt="Оценка 5 из 5">
+              <time class="review__date" datetime="2022-04-02">02.04.2022</time>
+              <p class="review__text">Система огонь! Уже шестой проект Система огонь! Уже шестой проект на ней делаю. Уже шестой проект Система огонь!</p>
+              <img class="review__like" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__like-text">Нравится</span>
+              <img class="review__dislike" src="img\icons\like.png" width="30" height="30" alt="">
+              <span class="review__dislike-count">0</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <img class="cta__bg" src="img\cta-backgr.png" width="1580" height="813" alt="">
+      <div class="container">
+        <h2 class="cta__title">Попробуйте <span class="cta__accent">бесплатно</span></h2>
+        <p class="cta__text">Используйте систему продвижения на маркетплейсах по максимуму</p>
+        <a class="button button--accent" href="#">Начать продвижение</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__card">
+        <img class="footer__logo" src="img/icons/logo.png" width="262" height="26" alt="TOGOTOP">
+        <p class="footer__contact footer__contact--phone">
+          <span class="footer__label">Телефон:</span> 
+          <a class="footer__value footer__accent-link footer__accent-link--plain" href="tel:+79391110534">+7 (939) 111-05-34</a>
+        </p>
+        <p class="footer__contact footer__contact--mail">
+          <span class="footer__label">Почта для общих вопросов:</span> 
+          <a class="footer__accent-link" href="mailto:info@togotop.ru">info@togotop.ru</a></p>
+        <p class="footer__contact footer__contact--partners">
+          <span class="footer__label">Партнёрский отдел:</span> 
+          <a class="footer__accent-link" href="mailto:partners@togotop.ru">partners@togotop.ru</a></p>
+        <div class="footer__line footer__line--1"></div>
+        <p class="footer__address">
+          <span>
+            <span class="footer__label">Адрес:</span> 
+            <b class="footer__value">г. Москва, Нижегородская ул., 29-33с5 (БЦ Нижегородский).</b></span><span><span class="footer__label">Работа офиса:</span> <b class="footer__value">с 09:00 до 19:00 по московскому времени.</b></span></p>
+        <div class="footer__line footer__line--2"></div>
+        <nav class="footer__nav" aria-label="Меню в подвале">
+          <div class="footer__col"><a class="footer__title" href="#services">Сервисы</a><ul class="footer__list">
+            <li><a class="footer__link" href="#">Выкупы</a></li><li><a class="footer__link" href="#">Лайки</a></li><li><a class="footer__link" href="#">Отзывы</a></li><li><a class="footer__link" href="#">Продвижение под ключ</a></li><li><a class="footer__link" href="#">Аналитика</a></li></ul></div>
+          <div class="footer__col"><a class="footer__title" href="#partners">Партнерам</a><ul class="footer__list">
+            <li><a class="footer__link" href="#">Реферальная программа</a></li><li><a class="footer__link" href="#">Для агентств</a></li><li><a class="footer__link" href="#partners">Наши партнеры</a></li></ul></div>
+          <div class="footer__col"><a class="footer__title" href="#help">Сервисы</a><ul class="footer__list">
+            <li><a class="footer__link" href="#">Документация</a></li><li><a class="footer__link" href="#">Обучение</a></li><li><a class="footer__link" href="#">Часто задаваемые вопросы</a></li><li><a class="footer__link" href="#">Отзывы клиентов</a></li><li><a class="footer__link" href="#">Блог для селлеров</a></li><li><a class="footer__link" href="#">Наши контакты</a></li></ul></div>
+          <div class="footer__col"><a class="footer__title" href="#">Платформа</a><ul class="footer__list">
+            <li><a class="footer__link" href="#">Техподдержка</a></li><li><a class="footer__link" href="#">Как начать продажи на маркетплейсах</a></li><li><a class="footer__link" href="#">Обновления платформы</a></li><li><a class="footer__link" href="#">Блог для селлеров</a></li><li><a class="footer__link" href="#">Документация</a></li></ul></div>
+          <div class="footer__col"><a class="footer__title" href="#">О нас</a><ul class="footer__list">
+            <li><a class="footer__link" href="#">Контакты</a></li><li><a class="footer__link" href="#">О компании</a></li><li><a class="footer__link" href="#">Вакансии</a></li><li><a class="footer__link" href="#">Оферта и соглашения</a></li></ul></div>
+          <div class="footer__col footer__col--r2"><a class="footer__title" href="#how-it-works">Как это работает</a></div>
+          <div class="footer__col footer__col--r2"><a class="footer__title" href="#tariffs">Тарифы</a></div>
+          <div class="footer__col footer__col--r2"><a class="footer__title" href="#migration">Переезд на TOGOTOP</a></div>
+          <div class="footer__col footer__col--r2"><a class="footer__title" href="#">Ваши идеи</a></div>
+        </nav>
+        <div class="footer__socials">
+          <a class="footer__social" href="#" aria-label="ВКонтакте"><img src="img\icons\vk.png" width="52" height="52" alt=""></a>
+          <a class="footer__social" href="#" aria-label="YouTube"><img src="img\icons\youtube.png" width="52" height="52" alt=""></a>
+          <a class="footer__social" href="#" aria-label="Telegram"><img src="img\icons\telegram.png" width="52" height="52" alt=""></a>
+          <a class="footer__social" href="#" aria-label="TikTok"><img src="img\icons\tiktok.png" width="52" height="52" alt=""></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© «ТОГО» — все права защищены, 2022</p>
+        <a class="footer__bottom-link" href="#">Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+  </div>
+</body>
+</html>
