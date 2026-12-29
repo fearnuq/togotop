@@ -1161,7 +1161,7 @@ img {
   height: 631px;
   border-radius: 20px;
   background: #191919;
-  font-size: 19px;
+  font-size: 18px;
   line-height: 147%;
   letter-spacing: 0%;
 }
@@ -1223,6 +1223,9 @@ img {
 }
 .footer__accent-link--plain {
   text-decoration: none;
+}
+.footer__value{
+  font-weight: 400;
 }
 .footer__nav {
   left: 35px;
