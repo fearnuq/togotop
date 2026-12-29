@@ -1,0 +1,72 @@
+.steps {
+    margin-top: 194px;
+    &__grid { 
+        position: relative; 
+        height: 465px; 
+        margin-top: 41px; 
+    }
+    &__img{
+        justify-self: center;
+        margin-top: 55px;
+    }
+    &__list { 
+        position: absolute; 
+        left: 2px; 
+        top: 52px; 
+    }
+    &__item {
+        position: relative;
+        height: 101px;
+        margin-bottom: 46px;
+        padding-left: 105px;
+        &:last-child { 
+            margin-bottom: 0; 
+        }
+    }
+    &__num {
+        position: absolute;
+        left: 0;
+        top: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 64px;
+        height: 64px;
+        border: 4px solid @color-purple;
+        border-radius: 50%;
+        font-family: @font-main;
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 1;
+        &--green { 
+            border-color: @color-green; 
+            background: @color-green; 
+        }
+    }
+    &__title { 
+        margin-top: 1px; 
+        font-size: 25px; 
+        font-weight: 800; 
+        line-height: 1.47; 
+        white-space: nowrap; 
+    }
+    &__text { 
+        margin-top: 5px; 
+        font-size: 20px; 
+        font-weight: 400; 
+        line-height: 1.47; 
+        white-space: nowrap; 
+        b { 
+            font-weight: 800; 
+        } 
+    }
+    &__card {
+        position: absolute;
+        left: 650px;
+        top: 0;
+        width: 650px;
+        height: 465px;
+        border-radius: @radius-lg;
+        background: @color-surface;
+    }
+}
